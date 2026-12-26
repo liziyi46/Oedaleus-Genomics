@@ -1,0 +1,21 @@
+popid: Mongolia
+nseq: 48
+L: 3748674
+whether_folded: true
+SFS: 99425.21756374961 30182.63261258333 14486.29202481992 6697.721400271364 4153.171985247674 2625.622232474834 1904.715228925671 1401.696018374372 1141.916320552242 956.2097564770436 847.0622327910472 775.5582644513067 720.3159991150369 694.9533528026629 682.5105425822221 691.0648662656952 731.2744750685838 780.4735758814556 405.5915475672917 0 0 0 0 0
+smallest_size_of_SFS_bin_used_for_estimation: 2
+pct_training: 0.67
+nrand: 11 23 34 46
+project_dir: Oa_Mongolia_48M_multi_epoch_no_singleton
+stairway_plot_dir: stairway_plot_es
+ninput: 200
+theta_upper_bound: 0.2
+dimension_factor: 2000
+mu: 2.8e-9
+year_per_generation: 1
+plot_title: Oa_Mongolia_multi_epoch_no_singleton
+xrange: 0.1,10000
+yrange: 0,0
+xspacing: 2
+yspacing: 2
+fontsize: 12
