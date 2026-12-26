@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.log
+*.bed
+*.bim
+*.fam
+*.Q
+*.P
+*.vcf
+*.vcf.gz
+*.bam
+*.fastq*
+*.fq*
+CV_summary.tsv
+CV_replicates.tsv
+chromosomes.tsv
+best_K.txt
