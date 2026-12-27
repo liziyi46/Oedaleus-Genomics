@@ -1,4 +1,4 @@
-"""python tests.py results"""
+"""python compare_burden.py results"""
 import sys
 from pathlib import Path
 

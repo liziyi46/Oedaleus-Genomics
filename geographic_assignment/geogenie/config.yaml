@@ -1,0 +1,82 @@
+# CSV columns: sample, Longitude, Latitude.
+
+vcf: "data/none.mind50.geno20.nomaf.vcf.gz"
+# Mask both coordinates for E1–E10 in sample_data only.
+sample_data: "data/coords_geogenie.csv"
+known_sample_data: "data/coords_known_all.csv"
+prop_unknowns: 0.0
+
+min_mac: 2
+max_SNPs: null
+embedding_type: "none"
+n_components: null
+embedding_sensitivity: 1.0
+tsne_perplexity: 30
+polynomial_degree: 2
+n_init: 4
+
+nlayers: 10
+width: 256
+dropout_prop: 0.25
+criterion: "rmse"
+load_best_params: null
+use_gradient_boosting: false
+dtype: "float32"
+
+batch_size: 64
+max_epochs: 5000
+learning_rate: 0.001
+l2_reg: 0.0
+early_stop_patience: 48
+train_split: 0.8
+val_split: 0.2
+
+do_bootstrap: true
+nboots: 100
+
+do_gridsearch: false
+n_iter: 100
+sqldb: null
+lr_scheduler_patience: 16
+lr_scheduler_factor: 0.5
+factor: 1.0
+grad_clip: false
+
+use_weighted: "loss"
+oversample_method: "kmeans"
+oversample_neighbors: 5
+n_bins: 6
+use_kmeans: false
+use_kde: true
+use_dbscan: false
+w_power: 1.0
+max_clusters: 10
+focus_regions: null
+normalize_sample_weights: true
+
+detect_outliers: true
+min_nn_dist: 1000
+scale_factor: 100
+significance_level: 0.05
+maxk: 20
+
+show_plots: false
+fontsize: 24
+filetype: "png"
+plot_dpi: 300
+remove_splines: false
+basemap_fips: null
+samples_to_plot: "E1,E2,E3,E4,E5,E6,E7,E8,E9,E10"
+n_contour_levels: 20
+min_colorscale: 0
+max_colorscale: 300
+sample_point_scale: 2
+bbox_buffer: 0.1
+
+prefix: "Oa173_E1E10_PAPER_REPRODUCTION"
+output_dir: "results"
+seed: 20260826
+gpu_number: null
+verbose: 1
+debug: false
+shapefile: "https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip"
